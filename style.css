@@ -1,0 +1,217 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: cursive;
+}
+
+.navbar {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding-left: 50px;
+  padding-right: 50px;
+  background: gray;
+  width: 100%;
+  height: 46px;
+}
+
+.navbar img {
+  height: 46px;
+  padding: 2px;
+}
+
+
+
+ nav {
+  display: flex;
+  flex-direction: row;
+  align-content: end;
+}
+
+nav ul {
+  display: flex;
+  align-items: end;
+  list-style: none;
+}
+
+nav ul li {
+  display: inline-block;
+  margin-right: 0px;
+  padding: 12px;
+  transition: background 0.5s;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+}
+
+nav ul li:hover {
+  background: red;
+} 
+
+
+
+
+
+/* menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu-item {
+  position: relative;
+}
+
+.menu-item a {
+  text-decoration: none;
+  color: #000;
+  padding: 10px;
+  display: block;
+}
+
+.submenu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #f9f9f9;
+  padding: 10px;
+  border: 1px solid #ddd;
+  display: none;
+}
+
+.submenu li {
+  margin-bottom: 10px;
+}
+
+.submenu li:last-child {
+  margin-bottom: 0;
+}
+
+.menu-item:hover .submenu {
+  display: block;
+}
+
+.submenu li a:hover {
+  background-color: #ccc;
+} */
+
+
+
+/*-----End of navigation bar-----*/
+
+.main {
+  max-width: 100%;
+  margin: 0px;
+  background: url(./images/photo1a.jpg) yellow;
+  color: white;
+}
+
+.row {
+  display: flex;
+  align-content: row;
+  justify-items: left;
+}
+
+.row-col1 {
+  width: 50%;
+  align-content: center;
+  justify-items: center;
+  padding-left: 200px;
+}
+
+.row-col2 {
+  width: 50%;
+  align-content: center;
+  justify-items: center;
+  height: 500px;
+  padding-left: 50px;
+}
+
+.profile {
+  padding: 0 280px 40px 280px;
+  align-self: center;
+}
+
+.profile p {
+  font-size: 22px;
+  text-align: center;
+}
+
+p button {
+  width: 105px;
+  border-radius: 10px;
+  font-family: cursive;
+  font-size: 18px;
+  color: white;
+  padding: 5px;
+  background: red;
+  transition: background 0.5s;
+}
+
+button:hover {
+  background: gray;
+}
+
+/*-----footer begins------*/
+
+.footer {
+  width: 100%;
+  background: #000;
+  color: #8a8a8a;
+  font-size: 14px;
+  padding: 20px;
+  align-self: center;
+  justify-self: center;
+}
+
+.footer .row {
+  display: flex;
+  flex-basis: 1;
+  padding-left: 80px;
+  flex-direction: row;
+  column-gap: 30px;
+}
+
+.footer-col-1,
+.footer-col-2,
+.footer-col-3 {
+  width: 30%;
+  text-align: center;
+  padding: 10px;
+}
+
+.footer-col-1 img {
+  width: 50px;
+  margin-bottom: 20px;
+}
+
+.footer p {
+  color: #8a8a8a;
+}
+
+.footer h3 {
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.footer li {
+  list-style-type: none;
+}
+
+.footer hr {
+  border: none;
+  background: #b5b5b5;
+  height: 1px;
+  margin: 5px 0;
+}
+
+.copyright-container {
+  padding: 1px;
+  text-align: center;
+}
